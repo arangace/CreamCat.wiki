@@ -1,6 +1,7 @@
 ## Introductions
 
 In recent years, the use of chat applications (e.g. Discord) has been increasingly common between online communities. While music applications, like Spotify, offer a large selection of high-quality music for streaming, they failed to meet the community’s demands for the ability to collaboratively control while streaming a playlist in synchronization. Discord music bots were developed to meet those demands, but they could only support a limited text interface on the Discord application.
+
 This project aims to develop a full-stack music streaming web application that provides an interface to publicly available audio libraries while having collaborative features, targeting smaller groups of individuals as our main users. The goal is to provide them a way to collaboratively control a playlist while listening to it synchronously, emulating a party or hangout environment in a virtual space.
 
 ## Related work
