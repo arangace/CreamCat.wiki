@@ -1,4 +1,4 @@
-## Introductions
+## Introduction
 
 In recent years, the use of chat applications (e.g. Discord) has been increasingly common between online communities. While music applications, like Spotify, offer a large selection of high-quality music for streaming, they failed to meet the community’s demands for the ability to collaboratively control while streaming a playlist in synchronization. Discord music bots were developed to meet those demands, but they could only support a limited text interface on the Discord application.
 
