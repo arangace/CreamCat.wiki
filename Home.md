@@ -1,12 +1,27 @@
-# COMPSCI 732/ SOFTENG 750
+# [Project name]: a collaborative music streaming service interface
 
-## Group 39 - Cream Cat
+## What is [Project name]?
+[Project name] is a music player designed to provide a collaborative experience for online listening parties. It acts as an interface to multiple audio streaming services, such as Spotify and Youtube APIs, to provide an extended selection of music choices. It also includes collaborative features such as a voting system for player control, shared music queues, and public/private music lobbies. 
 
-## Collaborative music streaming service interface
+### Overview
 
-| Team member |       UPI |
-| :---------- | :-------- |
-| Andy Huang  | 719718170 |
-| Sunho Jung  | 262156656 |
-| Wenxin Pan  | 604096303 |
-| Kevin Yee   |   9688569 |
+
+## Prerequisites
+
+### Common setup
+
+## Building
+
+## API
+
+## License
+
+
+
+
+## Contributors
+
+University of Auckland COMPSCI 732 / SOFTENG 750 Group 39 - Cream Cat
+
+### Team Members
+Andy Huang, Sunho Jung, Wenxin Pan, Kevin Yee
