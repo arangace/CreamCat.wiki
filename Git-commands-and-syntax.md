@@ -93,11 +93,11 @@ For the complete list of all commands, see https://git-scm.com/docs.
 |                               | [git-range-diff](https://git-scm.com/docs/git-range-diff)   | Compare two commit ranges (e.g. two versions of a branch)    |
 |                               | [git-shortlog](https://git-scm.com/docs/git-shortlog)       | Summarize *git log* output                                   |
 |                               | [git-describe](https://git-scm.com/docs/git-describe)       | Give an object a human readable name based on an available ref |
-| Patching                      | [git-apply]()                                               | https://git-scm.com/docs/git-applyApply a patch to files and/or to the index |
+| Patching                      | [git-apply](https://git-scm.com/docs/git-apply)             | Apply a patch to files and/or to the index                   |
 |                               | [git-cherry-pick](https://git-scm.com/docs/git-cherry-pick) | Apply the changes introduced by some existing commits        |
 |                               | [git-diff](https://git-scm.com/docs/git-diff)               | Show changes between commits, commit and working tree, etc   |
 |                               | [git-rebase](https://git-scm.com/docs/git-rebase)           | Reapply commits on top of another base tip                   |
 |                               | [git-revert](https://git-scm.com/docs/git-revert)           | Revert some existing commits                                 |
-| Debugging                     | [git-bisect]()                                              | https://git-scm.com/docs/git-bisectUse binary search to find the commit that introduced a bug |
+| Debugging                     | [git-bisect](https://git-scm.com/docs/git-bisect)           | Use binary search to find the commit that introduced a bug   |
 |                               | [git-blame](https://git-scm.com/docs/git-blame)             | Show what revision and author last modified each line of a file |
 |                               | [git-grep](https://git-scm.com/docs/git-grep)               | Print lines matching a pattern                               |
