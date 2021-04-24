@@ -31,6 +31,7 @@ If only one of the specified items should be chosen, the items are enclosed insi
 
 ```
 command {--argument1 | --argument2}
+command {-a | --argument}
 command {--required1 --also-required1 | --or-required2 [--optional2]}
 ```
 
@@ -74,7 +75,7 @@ For the complete list of all commands, see https://git-scm.com/docs.
 | git-reset       | Reset current HEAD to the specified state                    | https://git-scm.com/docs/git-reset       |
 | git-rm          | Remove files from the working tree and from the index        | https://git-scm.com/docs/git-rm          |
 | git-mv          | Move or rename a file, a directory, or a symlink             | https://git-scm.com/docs/git-mv          |
-|                 | ***<u>Branching and Merging**</u>**                          |                                          |
+|                 | **<u>Branching and Merging</u>**                             |                                          |
 | git-branch      | List, create, or delete branches                             | https://git-scm.com/docs/git-branch      |
 | git-checkout    | Switch branches or restore working tree files                | https://git-scm.com/docs/git-checkout    |
 | git-switch      | Switch branches                                              | https://git-scm.com/docs/git-switch      |
@@ -90,7 +91,7 @@ For the complete list of all commands, see https://git-scm.com/docs.
 | git-push        | Update remote refs along with associated objects             | https://git-scm.com/docs/git-push        |
 | git-remote      | Manage set of tracked repositories                           | https://git-scm.com/docs/git-remote      |
 | git-submodule   | Initialize, update or inspect submodules                     | https://git-scm.com/docs/git-submodule   |
-|                 | ***<u>Inspection and Comparison**</u>**                      |                                          |
+|                 | **<u>Inspection and Comparison</u>**                         |                                          |
 | git-show        | Show various types of objects                                | https://git-scm.com/docs/git-show        |
 | git-log         | Show commit logs                                             | https://git-scm.com/docs/git-log         |
 | git-diff        | Show changes between commits, commit and working tree, etc   | https://git-scm.com/docs/git-diff        |
