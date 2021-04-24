@@ -1,6 +1,6 @@
 # Workflow
 
-Guide: https://github.com/git-guides/git-commit
+Guide: https://github.com/git-guides/
 
 1. [Create an issue](https://github.com/arangace/CreamCat/wiki/Issues-guidelines)
 2. [Create a branch for issue](https://github.com/arangace/CreamCat/wiki/Branching-guidelines)
