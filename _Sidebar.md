@@ -1,0 +1,25 @@
+### [Home](https://github.com/arangace/CreamCat/wiki)
+
+[Documentation]()
+
+[API]()
+
+---
+
+[Project Proposal](https://github.com/arangace/CreamCat/wiki/Project-Proposal)
+
+[Project Management](https://github.com/arangace/CreamCat/wiki/Project-Management)
+
+- [Github Workflow](https://github.com/arangace/CreamCat/wiki/Github-Workflow)
+  - [Issue guidelines]()
+  - [Branching guidelines]()
+  - [Commit guidelines](https://github.com/arangace/CreamCat/wiki/Commit-guidelines)
+    - [Commit message guidelines](https://github.com/arangace/CreamCat/wiki/Commit-message-guidelines)
+  - [Pull request guidelines]()
+  - [Merging guidelines]()
+
+[Useful Information]()
+
+- [Git and Github terms](https://github.com/arangace/CreamCat/wiki/Git-and-Github-terms)
+- [Git commands and syntax](https://github.com/arangace/CreamCat/wiki/Git-commands-and-syntax)
+- [GitHub Pull Requests and Issues extension](https://github.com/arangace/CreamCat/wiki/GitHub-Pull-Requests-and-Issues-extension)
