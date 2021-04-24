@@ -1,6 +1,7 @@
 # How to understand command line syntax?
 
 Reference: https://developers.google.com/style/code-syntax
+
 Cheatsheet: https://training.github.com/downloads/github-git-cheat-sheet/
 
 ## Required items (commands, arguments, etc.)
