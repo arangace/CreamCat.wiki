@@ -90,7 +90,7 @@ To combine multiple commits into a single commit. Also a Git command.
 
 ## pull
 
-Pull refers to when you are fetching in changes and merging them. For instance, if someone has edited the remote file you're both working on, you'll want to pull in those changes to your local copy so that it's up to date. See also fetch.
+A combination of fetch + merge. Pull refers to when you are fetching in changes and merging them. For instance, if someone has edited the remote file you're both working on, you'll want to pull in those changes to your local copy so that it's up to date. See also fetch.
 
 ### fetch
 
