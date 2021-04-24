@@ -62,6 +62,15 @@ A branch used to experiment with a new feature or fix an issue that is not in pr
 
 A regular Git branch that is used by a developer to identify a conceptual line of development. Since branches are very easy and inexpensive, it is often desirable to have several small branches that each contain very well defined concepts or small incremental yet related changes. Can also be called a feature branch.
 
+# merge
+
+Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. A merge can be done through a pull request via the GitHub.com web interface if there are no conflicting changes, or can always be done via the command line. `git merge` can be used to merge a `git fetch` to your local repository when a merge conflict is expected.
+
+### merge conflict
+
+A difference that occurs between merged branches. Merge conflicts happen when people make different changes to the same line of the same file, or when one person edits a file and another person deletes the same file. The merge conflict must be resolved before you can merge the branches.
+
+
 # Changes to local repository
 
 ## clone
@@ -90,25 +99,17 @@ To combine multiple commits into a single commit. Also a Git command.
 
 ## pull
 
-A combination of fetch + merge. Pull refers to when you are fetching in changes and merging them. For instance, if someone has edited the remote file you're both working on, you'll want to pull in those changes to your local copy so that it's up to date. See also fetch.
+A combination of `git fetch` + `git merge`. Pull refers to when you are fetching in changes and merging them. For instance, if someone has edited the remote file you're both working on, you'll want to pull in those changes to your local copy so that it's up to date. See also fetch.
 
 ### fetch
 
-When you use `git fetch`, you're adding changes from the remote repository to your local working branch without committing them. Unlike `git pull`, fetching allows you to review changes before committing them to your local branch.
+When you use `git fetch`, you're adding changes from the remote repository to your local working branch without committing them. Unlike `git pull`, fetching allows you to review changes before committing them to your local branch. `git fetch` can be used to first update all remote tracking branches before losing network connectivity, and then later try to run `git pull`.
 
 # Changes to remote repository
 
 ## remote
 
 This is the version of a repository or branch that is hosted on a server, most likely GitHub.com. Remote versions can be connected to local clones so that changes can be synced.
-
-## merge
-
-Merging takes the changes from one branch (in the same repository or from a fork), and applies them into another. This often happens as a "pull request" (which can be thought of as a request to merge), or via the command line. A merge can be done through a pull request via the GitHub.com web interface if there are no conflicting changes, or can always be done via the command line.
-
-### merge conflict
-
-A difference that occurs between merged branches. Merge conflicts happen when people make different changes to the same line of the same file, or when one person edits a file and another person deletes the same file. The merge conflict must be resolved before you can merge the branches.
 
 ## pull request
 
