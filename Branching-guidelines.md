@@ -23,7 +23,9 @@ Used to aid parallel development between team members, ease tracking of features
 
 ## Feature branches 
 
-Used to develop new features for the upcoming or a distant future release. It exists as long as the feature is in development, but will eventually be merged back into `develop` or discarded. Feature branches typically exist in developer repos only, not in `origin`.
+Used to develop new features for the upcoming or a distant future release. It exists as long as the feature is in development, but will eventually be merged back into `develop` or discarded. 
+
+Feature branches typically exist in developer repositories only, not in `origin`.
 
 - **May** branch off from: `develop`
 - **Must** merge back into: `develop`
