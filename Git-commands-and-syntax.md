@@ -74,7 +74,7 @@ For the complete list of all commands, see https://git-scm.com/docs.
 | git-reset       | Reset current HEAD to the specified state                    | https://git-scm.com/docs/git-reset       |
 | git-rm          | Remove files from the working tree and from the index        | https://git-scm.com/docs/git-rm          |
 | git-mv          | Move or rename a file, a directory, or a symlink             | https://git-scm.com/docs/git-mv          |
-|                 | **<u>*Branching and Merging*</u>**                           |                                          |
+|                 | ***<u>Branching and Merging**</u>**                          |                                          |
 | git-branch      | List, create, or delete branches                             | https://git-scm.com/docs/git-branch      |
 | git-checkout    | Switch branches or restore working tree files                | https://git-scm.com/docs/git-checkout    |
 | git-switch      | Switch branches                                              | https://git-scm.com/docs/git-switch      |
@@ -84,13 +84,13 @@ For the complete list of all commands, see https://git-scm.com/docs.
 | git-stash       | Stash the changes in a dirty working directory away          | https://git-scm.com/docs/git-stash       |
 | git-tag         | Create, list, delete or verify a tag object signed with GPG  | https://git-scm.com/docs/git-tag         |
 | git-worktree    | Manage multiple working trees                                | https://git-scm.com/docs/git-worktree    |
-|                 | *<u>**Sharing and Updating Projects**</u>*                   |                                          |
+|                 | <u>**Sharing and Updating Projects**</u>                     |                                          |
 | git-fetch       | Download objects and refs from another repository            | https://git-scm.com/docs/git-fetch       |
 | git-pull        | Fetch from and integrate with another repository or a local branch | https://git-scm.com/docs/git-pull        |
 | git-push        | Update remote refs along with associated objects             | https://git-scm.com/docs/git-push        |
 | git-remote      | Manage set of tracked repositories                           | https://git-scm.com/docs/git-remote      |
 | git-submodule   | Initialize, update or inspect submodules                     | https://git-scm.com/docs/git-submodule   |
-|                 | **<u>*Inspection and Comparison*</u>**                       |                                          |
+|                 | ***<u>Inspection and Comparison**</u>**                      |                                          |
 | git-show        | Show various types of objects                                | https://git-scm.com/docs/git-show        |
 | git-log         | Show commit logs                                             | https://git-scm.com/docs/git-log         |
 | git-diff        | Show changes between commits, commit and working tree, etc   | https://git-scm.com/docs/git-diff        |
@@ -98,18 +98,13 @@ For the complete list of all commands, see https://git-scm.com/docs.
 | git-range-diff  | Compare two commit ranges (e.g. two versions of a branch)    | https://git-scm.com/docs/git-range-diff  |
 | git-shortlog    | Summarize *git log* output                                   | https://git-scm.com/docs/git-shortlog    |
 | git-describe    | Give an object a human readable name based on an available ref | https://git-scm.com/docs/git-describe    |
-|                 | *<u>**Patching**</u>*                                        |                                          |
+|                 | <u>**Patching**</u>                                          |                                          |
 | git-apply       | Apply a patch to files and/or to the index                   | https://git-scm.com/docs/git-apply       |
 | git-cherry-pick | Apply the changes introduced by some existing commits        | https://git-scm.com/docs/git-cherry-pick |
 | git-diff        | Show changes between commits, commit and working tree, etc   | https://git-scm.com/docs/git-diff        |
 | git-rebase      | Reapply commits on top of another base tip                   | https://git-scm.com/docs/git-rebase      |
 | git-revert      | Revert some existing commits                                 | https://git-scm.com/docs/git-revert      |
-|                 | *<u>**Debugging**</u>*                                       |                                          |
+|                 | <u>**Debugging**</u>                                         |                                          |
 | git-bisect      | Use binary search to find the commit that introduced a bug   | https://git-scm.com/docs/git-bisect      |
 | git-blame       | Show what revision and author last modified each line of a file | https://git-scm.com/docs/git-blame       |
 | git-grep        | Print lines matching a pattern                               | https://git-scm.com/docs/git-grep        |
-
-
-
-
-
