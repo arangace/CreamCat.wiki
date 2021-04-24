@@ -11,7 +11,7 @@
 [Project Management](https://github.com/arangace/CreamCat/wiki/Project-Management)
 
 - [Github Workflow](https://github.com/arangace/CreamCat/wiki/Github-Workflow)
-  - [Issue guidelines]()
+  - [Issues guidelines](https://github.com/arangace/CreamCat/wiki/Issues-guidelines)
   - [Branching guidelines](https://github.com/arangace/CreamCat/wiki/Branching-guidelines)
   - [Commit guidelines](https://github.com/arangace/CreamCat/wiki/Commit-guidelines)
     - [Commit message guidelines](https://github.com/arangace/CreamCat/wiki/Commit-message-guidelines)
