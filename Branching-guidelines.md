@@ -27,7 +27,13 @@ Used to develop new features for the upcoming or a distant future release. It ex
 
 - **May** branch off from: `develop`
 - **Must** merge back into: `develop`
-- Branch naming convention: anything except `main`, `master`, `develop`, `release-*`, or `hotfix-*`
+
+### Naming convention
+
+- Anything except `main`, `master`, `develop`, `release-*`, or `hotfix-*`
+- Use `-` as separators
+- Include issue number (e.g., `feature-1532-add-backend`)
+- Use issue name if possible
 
 #### Incorporating a finished feature on develop 
 
