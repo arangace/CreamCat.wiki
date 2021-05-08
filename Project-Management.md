@@ -4,17 +4,27 @@ To be mentioned:
 For this project we implemented a scrum methodology. The team would get together where we decide our sprints, the duration of the sprint and what we want to achieve by that time frame. Our sprints usually are quite fast, usually a week where we want a number of features to be added to deployment. Where smaller implementations towards that goal happen every one or two days. Daily scrums are held at 2pm everyday unless specified otherwise from members being unable to meet. During these daily scrums pull requests, issues, clarifications and other features are discussed to enable a clean set of working code and issues for development until the next daily scrum. At the end of a sprint, code is then reviewed, refactored and explained to test. Once satisfied, a deployment version of the software is then released. 
 
 ## Meeting minutes
-Meetings are held everyday at 2pm on Zoom or Discord, discussions inbetween these meetings are facilitated through Slack for help or clarification. Details of meeting minutes are at the appendices.
+Meetings are held everyday at 2pm on Zoom or Discord, discussions in-between these meetings are facilitated through Slack for help or clarification. Details of meeting minutes are at the appendices.
 
-* Architecture
-* Plan
-* Roles
 
+## Task Breakdown
+All team members were responsible for continuous integration and development of the project, working on all aspects of the project to fully understand the tech stack. Each team member was assigned a feature/issue to implement during the sprints. 
+* Assignment
+Code merging and reviewing was handled by members who did not work on the reviewed code. This ensured that each developer would not merge their own pull request so more errors were caught and implemented good coding practices. No scrum master was officially appointed but would switch from members depending on the clearest vision going forward.
+
+## Version Control
+Our team used a feature branch workflow where new features linked to issues would be created and a branch implementing that branch would be created. The branch will then be closed once that issue is closed. All feature branches would be merged into a develop branch where branches should always be created from. Develop should always be working and without errors as all team members would be creating branches from it. Develop is merged to main once a deployable version is tested and ready. 
+* Commits
+Commits are made once a working function of a feature is completed. Commits are made locally on a local branch whenever code is implemented. 
 * When and what to branch (Source control architecture)
+Branches are created for each feature. Branches are then reviewed upon pull requests and deleted once the issue is closed.
 * Branch naming conventions
+Naming specified in the issue section
 * Commit message guideline
-* How to merge
+Commit messages are specified with a prefix i.e. feat and with a meaningful commit message specifying what has been fixed or done.
+
 # Appendix
+## Meeting Minutes
 
 24/03/2021
 Discussed project proposal ideas, tech stack and management strategies
