@@ -11,7 +11,7 @@
 # Functional tests
 For socket.io related functionality, JEST tests did not provide a meaningful way of testing the exchanges and logic behind the server. Functional testing on the other hand, provided a much indicative way of testing difference scenarios that could occur when using the application.
 
-To perform the following tests, the backend and frontend should both be running. Rooms will need to created through the Create Room page and joined via the Join Room page (the Room ID for each room can be found in the header of the Room page). According to the scenarios, the tester may have create/join one or more room instances to test different functionalities of the application.  All the instances need to be displayed on screen for these tests to run properly. The Google Chrome browser is recommended for these tests.
+To perform the following tests, the backend and frontend should both be running. Rooms will need to created through the Create Room page and joined via the Join Room page (the Room ID for each room can be found in the header of the Room page). According to the scenarios, the tester may have create/join one or more room instances to test different functionalities of the application.  All the instances need to be displayed on screen for these tests to run properly. The Google Chrome browser is recommended for these tests. The list below shows some of the tests that were performed, designed to simulate different use cases and scenarios.
 
 | ID   | Test procedure                                               | Expected                                                     | Results |
 | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------- |
