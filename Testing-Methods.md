@@ -13,11 +13,24 @@ we did this by using the react testing library to
 - check whether dummy database data was correctly rendered on the page
 - check that the html code correctly rendered in our page.
 
-## 2. backend testing - testing axios calls
+## 2. backend testing 
 To run our frontend test you need to input into the terminal 
 1. cd backend
 2. npm test
 
+The backend testing was split between testing the rooms and the playlist
+the testing consisted of whether or not the backend logic correctly responded to
+(Rooms)
+- creating a new room with a mixture of its data missing (e.g. no title, no password,... etc
+- Joining an existing room with and without a password
+- when joining a room whether the user was denied when a password was wrong
+
+(Playlist)
+- adding a new song with missing room information
+- trying to add a song to a non existent room 
+- adding a song with missing song information (e.g. no title, no url,... etc)
+- retrieveing the playlist with missing room information
+- trying to get a playlist from a non existent room 
 
 # Functional tests
 For socket.io related functionality, JEST tests did not provide a meaningful way of testing the exchanges and logic behind the server. Functional testing on the other hand, provided a much indicative way of testing difference scenarios that could occur when using the application.
