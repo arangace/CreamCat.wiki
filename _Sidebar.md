@@ -15,9 +15,6 @@
   - [Branching guidelines](https://github.com/arangace/CreamCat/wiki/Branching-guidelines)
   - [Commit guidelines](https://github.com/arangace/CreamCat/wiki/Commit-guidelines)
     - [Commit message guidelines](https://github.com/arangace/CreamCat/wiki/Commit-message-guidelines)
-  - [Pull request guidelines]()
-  - [Merging guidelines]()
-
 [Useful Information]()
 
 - [Git and Github terms](https://github.com/arangace/CreamCat/wiki/Git-and-Github-terms)
