@@ -6,7 +6,7 @@ To run our frontend test you need to input into the terminal
 2. npm test
 
 To perform the testing of the frontend we needed to test when and how the components rendered on the page.
-we did this by using the react testing library to 
+We did this by using the react testing library to 
 - check the rendering of all the components.
 - check the form inputs in all pages.
 - check the buttons in each of the components fires the correct event and submits the forms correctly.
