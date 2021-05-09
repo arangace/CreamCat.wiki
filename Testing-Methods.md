@@ -1,7 +1,10 @@
 # Jest tests
-- our Jest testing was split up into frontend and backend testing
+- our Jest testing was split up into frontend and backend testing.
 ## 1. frontend testing
-to perform the testing of the frontend we needed to test when and how the components rendered on the page.
+To run our frontend test you need to input into the terminal 
+1. cd frontend
+2. npm test
+To perform the testing of the frontend we needed to test when and how the components rendered on the page.
 we did this by using the react testing library to 
 - check the rendering of all the components.
 - check the form inputs in all pages.
@@ -10,6 +13,9 @@ we did this by using the react testing library to
 - check that the html code correctly rendered in our page.
 
 ## 2. backend testing - testing axios calls
+To run our frontend test you need to input into the terminal 
+1. cd backend
+2. npm test
 
 
 # Functional tests
