@@ -2,8 +2,6 @@
 
 [Documentation]()
 
-[API]()
-
 ---
 
 [Project Proposal](https://github.com/arangace/CreamCat/wiki/Project-Proposal)
