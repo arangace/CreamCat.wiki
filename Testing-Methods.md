@@ -4,6 +4,7 @@
 To run our frontend test you need to input into the terminal 
 1. cd frontend
 2. npm test
+
 To perform the testing of the frontend we needed to test when and how the components rendered on the page.
 we did this by using the react testing library to 
 - check the rendering of all the components.
