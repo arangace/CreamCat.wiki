@@ -1,11 +1,11 @@
 # Jest tests
 - our Jest testing was split up into frontend and backend testing
-1. frontend testing
+## 1. frontend testing
 - checking the rendering of all the components.
 - checking the form inputs in all pages.
 - checking the buttons in each components fires the correct event.
 
-2. backend testing - testing axios calls
+## 2. backend testing - testing axios calls
 
 
 # Functional tests
