@@ -18,8 +18,8 @@ To run our frontend test you need to input into the terminal
 1. cd backend
 2. npm test
 
-The backend testing was split between testing the rooms and the playlist
-the testing consisted of whether or not the backend logic correctly responded to
+The backend testing was split between testing the rooms and the playlist.
+The testing consisted of whether or not the backend logic correctly responded to
 
 (Rooms)
 - creating a new room with a mixture of its data missing (e.g. no title, no password,... etc
